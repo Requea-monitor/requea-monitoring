@@ -3,10 +3,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -17,18 +13,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=54e726e08d5546a3921a51ba71d8655b&pctx=7349be535cd34fc0983b0ad5ecde1f4a"
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=54e726e08d5546a3921a51ba71d8655b&pctx=ab201394cf114f9b9b090c3e5c16c616"
   },
   "00000008004D7347": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -39,9 +35,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=61a6014fa93248a39189dd9567c34b9e&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=61a6014fa93248a39189dd9567c34b9e&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-11-27T14:49:32+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666087927905</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836665390</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -51,10 +51,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -65,9 +61,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=65e6032088c3491d9ad02f6332f4117c&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=65e6032088c3491d9ad02f6332f4117c&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-10-30T22:01:10+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666087927848</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836655482</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -77,10 +77,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -91,18 +87,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=a84e3aa1c87e42c58f8cd0e187f5083f&pctx=7349be535cd34fc0983b0ad5ecde1f4a"
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=a84e3aa1c87e42c58f8cd0e187f5083f&pctx=ab201394cf114f9b9b090c3e5c16c616"
   },
   "00000008004C8531": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -113,18 +109,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4867f9026018682cd78d864f3&pctx=7349be535cd34fc0983b0ad5ecde1f4a"
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4867f9026018682cd78d864f3&pctx=ab201394cf114f9b9b090c3e5c16c616"
   },
   "00000008004C8532": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -135,18 +131,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4867f9026018682cf952a7dc3&pctx=7349be535cd34fc0983b0ad5ecde1f4a"
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4867f9026018682cf952a7dc3&pctx=ab201394cf114f9b9b090c3e5c16c616"
   },
   "00000008004C7447": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -157,9 +153,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4867f9026018682d1871060a5&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4867f9026018682d1871060a5&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-07-23T11:46:59+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666054520048</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103375645</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -169,10 +169,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -183,18 +179,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4867f9026018682d1d5081219&pctx=7349be535cd34fc0983b0ad5ecde1f4a"
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4867f9026018682d1d5081219&pctx=ab201394cf114f9b9b090c3e5c16c616"
   },
   "00000008004CF990": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -205,10 +201,14 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
     "last_connection": "2026-11-03T23:20:09+01:00",
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba2b9bd13c88&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba2b9bd13c88&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">8988247000015976369</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103650039</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
     "commentaire": "Network REQUEA LoRaWAN REQUEA Roaming Firmware Version Municipality Geo location Hauteur 00000008004CD2D9 Active 00000008004CD2D9 Multitech IP67 Outdoor L4E1 Co"
@@ -217,10 +217,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -231,9 +227,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba2bc2e54225&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba2bc2e54225&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-09-30T19:19:32+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">8988247000015976310</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103438070</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -243,10 +243,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -257,18 +253,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba300e8c6cfd&pctx=7349be535cd34fc0983b0ad5ecde1f4a"
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba300e8c6cfd&pctx=ab201394cf114f9b9b090c3e5c16c616"
   },
   "00000008004CF98F": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -279,9 +275,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba30f40e28f8&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba30f40e28f8&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-10-20T11:57:04+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666054520139</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103649593</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -291,10 +291,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -305,9 +301,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488bddf530188c34595476a6f&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488bddf530188c34595476a6f&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-09-07T00:05:00+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666054520055</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103494032</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -317,10 +317,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -331,9 +327,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90867f8420018682d374a97e4c&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90867f8420018682d374a97e4c&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-08-13T19:03:59+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666054520071</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103383078</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -343,10 +343,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -357,9 +353,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90867f8420018682d40d3405a0&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90867f8420018682d40d3405a0&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-08-08T11:00:22+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666054520063</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103377088</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -369,10 +369,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -383,9 +379,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b9088b5ecbf0188ba2b8e40439d&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b9088b5ecbf0188ba2b8e40439d&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-08-10T19:07:21+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">8988247000016859689</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103653330</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" "
@@ -394,10 +394,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -408,9 +404,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b9088b5ecbf0188ba32b62559be&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b9088b5ecbf0188ba32b62559be&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-10-03T11:23:01+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">8988247000015976294</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103654395</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -420,10 +420,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -434,18 +430,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b9088b5ecbf0188ba3583b83e0f&pctx=7349be535cd34fc0983b0ad5ecde1f4a"
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=b3cd0b9088b5ecbf0188ba3583b83e0f&pctx=ab201394cf114f9b9b090c3e5c16c616"
   },
   "00000008004D7367": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -456,9 +452,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=c24d1d427533493c86913bbc3009345b&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=c24d1d427533493c86913bbc3009345b&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-11-03T22:28:41+01:00",
     "sim": "89882280666087927921",
     "imei": "359795836672164 3G/4G",
@@ -468,10 +468,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -482,9 +478,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=d54f697f9a4d41a690189c176578577e&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=d54f697f9a4d41a690189c176578577e&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-12-14T19:51:22+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666087927871</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836655441</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -494,10 +494,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -508,9 +504,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=e0ac05237cae425b8ece3df63c5c289c&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=e0ac05237cae425b8ece3df63c5c289c&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-10-07T21:20:53+02:00",
     "sim": "89882280666087927863",
     "imei": "359795836654022 3G/4G",
@@ -520,10 +520,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -534,9 +530,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=f0becbbc9970419aaed468cb11883c55&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=f0becbbc9970419aaed468cb11883c55&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-10-07T21:16:14+02:00",
     "sim": "89882280666087927913",
     "imei": "359795836662637 3G/4G",
@@ -546,10 +546,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -560,9 +556,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=f3603dc939184af18177d6cc1e7f0349&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=f3603dc939184af18177d6cc1e7f0349&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-11-16T00:45:23+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666087927897</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836673634</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -572,10 +572,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -586,9 +582,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=f7e2ddf1f9a441a2bad37a83e375d214&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=f7e2ddf1f9a441a2bad37a83e375d214&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-10-21T01:14:35+02:00",
     "sim": "89882280666087927855",
     "imei": "359795836674137 3G/4G",
@@ -598,10 +598,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -612,18 +608,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=5d8b9281ae7b4b43ba60fed63ee40284&pctx=cc3c1edd9932491a80c698909f1d84b9"
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=5d8b9281ae7b4b43ba60fed63ee40284&pctx=1a95afb695e840a0b2239ed1e12efc4a"
   },
   "00000008004C5179": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -634,10 +630,14 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
     "last_connection": "2026-10-12T19:44:36+02:00",
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=6af035c756f54a4692be479f7e91c78c&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=6af035c756f54a4692be479f7e91c78c&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">8988247000016859440</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103420797</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
     "commentaire": "Network Actility ThingPark API-K Autre Bouygues Objenious CloverNet Helium Kerlink SPN LaPoste Loriot.io Multitech LNS Orange Live Objects REQUEA LoRaWAN REQUEA"
@@ -646,10 +646,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -660,9 +656,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af48196367d0181a4dd5d823613&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af48196367d0181a4dd5d823613&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-11-04T14:32:13+01:00",
     "sim": "8933263207210208135",
     "imei": "351626103414394 3G/4G",
@@ -672,10 +672,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -686,9 +682,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488471a66018849606bcc1812&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488471a66018849606bcc1812&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-10-19T14:36:18+02:00",
     "sim": "8988247000015976260",
     "imei": "351626103657810 3G/4G",
@@ -698,10 +698,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -712,9 +708,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488471a660188496495460f6e&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488471a660188496495460f6e&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-12-06T12:18:18+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">8988247000015976393</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103658982</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -724,10 +724,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -738,9 +734,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488471a660188496ddc063433&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488471a660188496ddc063433&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-10-04T12:37:21+02:00",
     "sim": "89882280666054520147",
     "imei": "351626103659436 3G/4G",
@@ -750,10 +750,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -764,9 +760,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488471a6601884973862a4f70&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488471a6601884973862a4f70&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-10-22T15:59:37+02:00",
     "sim": "8988247000015976286",
     "imei": "351626103494115 3G/4G",
@@ -776,10 +776,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -790,9 +786,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba1c13551ddd&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0af488ba13780188ba1c13551ddd&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-10-11T19:18:06+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">8988247000015976336</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103409543</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -802,10 +802,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -816,9 +812,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90884711e801884962993266b6&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90884711e801884962993266b6&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-08-20T18:28:02+02:00",
     "sim": "8988247000015976252",
     "imei": "351626103658842 3G/4G",
@@ -828,10 +828,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -842,9 +838,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90884711e801884966710231e6&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90884711e801884966710231e6&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-12-03T11:14:17+01:00",
     "sim": "89882280666054520121",
     "imei": "351626103493992 3G/4G",
@@ -854,10 +854,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -868,9 +864,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90884711e80188496b4d3d5f54&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90884711e80188496b4d3d5f54&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-12-04T21:03:55+01:00",
     "sim": "8988247000015976377",
     "imei": "351626103658388 3G/4G",
@@ -880,10 +880,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -894,9 +890,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90884711e80188496c20c8734b&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90884711e80188496c20c8734b&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-11-18T10:11:38+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">8988247000070803326</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103658123</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -906,10 +906,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -920,9 +916,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=ee7a2b1e96fd4b22843eadba41b92a83&pctx=cc3c1edd9932491a80c698909f1d84b9",
+    "detail_url": "https://valvanoise.requea.com/do/Network/iotGateway:get?sysId=ee7a2b1e96fd4b22843eadba41b92a83&pctx=1a95afb695e840a0b2239ed1e12efc4a",
     "last_connection": "2026-11-02T00:40:25+01:00",
     "sim": "8988247000070803318",
     "imei": "359795836672172 3G/4G",
@@ -932,10 +932,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -946,10 +942,14 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
     "last_connection": "2026-07-22T18:32:57+02:00",
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823e90a0f05780&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823e90a0f05780&pctx=eede1647f9b24273abce5fca5b70670c",
     "sim": "8988247000070961041",
     "imei": "351626103418593 3G/4G",
     "commentaire": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">Carte SIM Transatel</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert"
@@ -958,10 +958,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -972,18 +968,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823e98765e2423&pctx=fe7dc3733ac5442d8c59fe1d06863302"
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823e98765e2423&pctx=eede1647f9b24273abce5fca5b70670c"
   },
   "00000008004C537A": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -994,9 +990,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823e99961238a3&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823e99961238a3&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-08-31T14:44:31+02:00",
     "sim": "8988247000070960456",
     "imei": "351626103419682 3G/4G",
@@ -1006,10 +1006,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1020,9 +1016,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823ea4151f4dfb&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823ea4151f4dfb&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-07-22T18:32:58+02:00",
     "sim": "8988247000070961025",
     "imei": "351626103420607 3G/4G",
@@ -1062,10 +1062,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1076,9 +1072,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823efd750b10e4&pctx=fe7dc3733ac5442d8c59fe1d06863302"
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823efd750b10e4&pctx=eede1647f9b24273abce5fca5b70670c"
   },
   "00000008004C5376": {
     "down_since": "2023-08-17T17:31:00+02:00",
@@ -1114,10 +1114,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1128,9 +1124,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823f08d0e05c9f&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823f08d0e05c9f&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-07-16T15:33:32+02:00",
     "sim": "8988247000070961009",
     "imei": "351626103420235 3G/4G",
@@ -1140,10 +1140,6 @@
     "down_since": "2026-11-25T08:46:30+01:00",
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": false
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": false
       },
@@ -1154,9 +1150,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": false
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": false
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823f1bff410c40&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823f1bff410c40&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-11-25T08:46:30+01:00",
     "sim": "8988247000016763691",
     "imei": "351626103435167 3G/4G",
@@ -1166,10 +1166,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1180,9 +1176,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823f1cf7292082&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0af4823b1c1601823f1cf7292082&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-07-03T13:00:18+02:00",
     "sim": "8988247000016859671",
     "imei": "351626103412612 3G/4G",
@@ -1192,10 +1192,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1206,18 +1202,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823e8eb8d40d51&pctx=fe7dc3733ac5442d8c59fe1d06863302"
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823e8eb8d40d51&pctx=eede1647f9b24273abce5fca5b70670c"
   },
   "00000008004C5175": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1228,9 +1224,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823e91c6c16d55&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823e91c6c16d55&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-09-16T11:26:50+02:00",
     "sim": "8988247000070960423",
     "imei": "351626103435084 3G/4G",
@@ -1240,10 +1240,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1254,9 +1250,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823e997d8e37e1&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823e997d8e37e1&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-07-03T13:03:46+02:00",
     "sim": "8988247000070961033",
     "imei": "351626103415201 3G/4G",
@@ -1266,10 +1266,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1280,9 +1276,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823e9a906e5c57&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823e9a906e5c57&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-12-23T12:28:02+01:00",
     "sim": "8988247000016763741",
     "imei": "351626103420565 3G/4G",
@@ -1310,10 +1310,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1324,9 +1320,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823ea494077682&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823ea494077682&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-11-14T21:56:35+01:00",
     "sim": "8933263209210193820",
     "imei": "351626103435076 3G/4G",
@@ -1336,10 +1336,6 @@
     "down_since": "2026-12-10T22:23:49+01:00",
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": false
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": false
       },
@@ -1350,9 +1346,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": false
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": false
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823efd6b107cd7&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823efd6b107cd7&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-12-10T22:23:49+01:00",
     "sim": "8933263209210193895",
     "imei": "351626103419658 3G/4G",
@@ -1362,10 +1362,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1376,18 +1372,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823efea713167a&pctx=fe7dc3733ac5442d8c59fe1d06863302"
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823efea713167a&pctx=eede1647f9b24273abce5fca5b70670c"
   },
   "00000008004C516E": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1398,10 +1394,14 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
     "last_connection": "2026-02-15T14:32:37+01:00",
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823f07b7c10a28&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823f07b7c10a28&pctx=eede1647f9b24273abce5fca5b70670c",
     "sim": "8988247000016763675",
     "imei": "351626103418346 3G/4G",
     "commentaire": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">Carte SIM Requea dans Routeur</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx"
@@ -1410,10 +1410,6 @@
     "down_since": "2026-03-18T18:14:16+01:00",
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": false
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": false
       },
@@ -1424,10 +1420,14 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": false
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": false
       }
     ],
     "last_connection": "2026-03-18T18:14:16+01:00",
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823f08dea23157&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823f08dea23157&pctx=eede1647f9b24273abce5fca5b70670c",
     "sim": "8988247000070961074",
     "imei": "351626103420771 3G/4G",
     "commentaire": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">Carte SIM + Routeur</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 propert"
@@ -1436,10 +1436,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1450,9 +1446,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823f1b9a6d1174&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823f1b9a6d1174&pctx=eede1647f9b24273abce5fca5b70670c",
     "last_connection": "2026-11-20T12:58:53+01:00",
     "sim": "8988247000016763717",
     "imei": "351626103420946 3G/4G",
@@ -1462,10 +1462,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1476,18 +1472,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823f1ba0be11c2&pctx=fe7dc3733ac5442d8c59fe1d06863302"
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=b3cd0b90823b057301823f1ba0be11c2&pctx=eede1647f9b24273abce5fca5b70670c"
   },
   "00000008004D7A02": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1498,18 +1494,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=1072f95bcbd04bd2bf28bf0bb21e1ab3&pctx=b94f69e0baac4bf9a0632a29db066c02"
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=1072f95bcbd04bd2bf28bf0bb21e1ab3&pctx=ea8db6ff718f40b79bdee54a716b0ae4"
   },
   "00000008004D7A09": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1520,18 +1516,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=1c2401ca239444589bbb9110a53adc15&pctx=b94f69e0baac4bf9a0632a29db066c02"
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=1c2401ca239444589bbb9110a53adc15&pctx=ea8db6ff718f40b79bdee54a716b0ae4"
   },
   "00000008004D7995": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1542,9 +1538,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=2cd34979c66a460ba44d343debda7bd4&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=2cd34979c66a460ba44d343debda7bd4&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-10-13T21:07:02+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836660888</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" "
@@ -1553,10 +1553,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1567,9 +1563,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=2d37d0f747824ef9aad71bfb4d66c710&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=2d37d0f747824ef9aad71bfb4d66c710&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-11-09T13:31:33+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836720294</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -1579,10 +1579,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1593,10 +1589,14 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
     "last_connection": "2026-07-16T19:07:57+02:00",
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=3d6d1fecf21b4b73b349e646f930e691&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=3d6d1fecf21b4b73b349e646f930e691&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">868998082025285</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
     "commentaire": "Phase 2"
@@ -1605,10 +1605,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1619,9 +1615,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=56a9487f50a34dbc8371e69c9b3a0a9c&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=56a9487f50a34dbc8371e69c9b3a0a9c&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-10-08T06:02:20+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">867929061724995</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -1631,10 +1631,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1645,18 +1641,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=8dbedc074d774da5abfdb0deecabce35&pctx=b94f69e0baac4bf9a0632a29db066c02"
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=8dbedc074d774da5abfdb0deecabce35&pctx=ea8db6ff718f40b79bdee54a716b0ae4"
   },
   "00000008004D7A03": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1667,9 +1663,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=92c6464db6a74a348ca743339a095792&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=92c6464db6a74a348ca743339a095792&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-11-28T19:45:19+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836720617</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -1679,10 +1679,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1693,9 +1689,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=9328a567ba5e4667bec7681573d6965e&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=9328a567ba5e4667bec7681573d6965e&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-06-04T11:08:25+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">867652073218976</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -1705,10 +1705,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1719,9 +1715,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=9921e27423044a86b8260df3cdd1e91f&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=9921e27423044a86b8260df3cdd1e91f&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-08-03T23:37:56+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">867652073218729</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -1731,10 +1731,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1745,9 +1741,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=a2cc401bf6f741e2b8096d0868fd1d2f&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=a2cc401bf6f741e2b8096d0868fd1d2f&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-11-09T13:31:41+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836724338</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" "
@@ -1756,10 +1756,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1770,9 +1766,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=a5e9d81aa4e44275a02f081d31229d1c&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=a5e9d81aa4e44275a02f081d31229d1c&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-11-18T00:31:25+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836721144</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" "
@@ -1781,10 +1781,6 @@
     "down_since": "2026-11-22T18:06:09+01:00",
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": false
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": false
       },
@@ -1795,10 +1791,14 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": false
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": false
       }
     ],
     "last_connection": "2026-11-22T18:06:09+01:00",
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=a82c0ffd040c49c89a7281e057b20409&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=a82c0ffd040c49c89a7281e057b20409&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836674111</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
     "commentaire": "Réseau REQUEA LoRaWAN Version de firmware Commune Géolocalisation Hauteur du support / batiment Tennis club Arbent Active 00000008004F12B8 Multitech IP67 Outdoo"
@@ -1807,10 +1807,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1821,9 +1817,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=c4e900839a56424790bb0374d7624dfe&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=c4e900839a56424790bb0374d7624dfe&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-07-02T09:48:12+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836672206</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -1833,10 +1833,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1847,9 +1843,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=f283707bd0d344d98091892db4af1d1c&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=f283707bd0d344d98091892db4af1d1c&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-08-03T23:09:06+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">867652073224842</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -1859,10 +1859,6 @@
     "down_since": "2025-09-23T17:40:26+02:00",
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": false
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": false
       },
@@ -1873,10 +1869,14 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": false
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": false
       }
     ],
     "last_connection": "2025-09-23T17:40:26+02:00",
-    "detail_url": "https://siea.requea.com/do/Network/iotGateway:get?sysId=2d9abb9e080047a0b23f4f6d007ec781&pctx=9a9cc095955d49f6b11cfd0ed75a5af8",
+    "detail_url": "https://siea.requea.com/do/Network/iotGateway:get?sysId=2d9abb9e080047a0b23f4f6d007ec781&pctx=341b2f6f712d43fe8e161bae9c080898",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">354959940536039</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" "
   },
@@ -1884,10 +1884,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1898,9 +1894,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://siea.requea.com/do/Network/iotGateway:get?sysId=81a4596a9ce34207a21ba40e97544952&pctx=9a9cc095955d49f6b11cfd0ed75a5af8",
+    "detail_url": "https://siea.requea.com/do/Network/iotGateway:get?sysId=81a4596a9ce34207a21ba40e97544952&pctx=341b2f6f712d43fe8e161bae9c080898",
     "last_connection": "2026-12-10T00:13:08+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836672370</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" "
@@ -1936,10 +1936,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1950,9 +1946,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://siea.requea.com/do/Network/iotGateway:get?sysId=ce9d74a0af3d4fffab1a69bacaf0a034&pctx=9a9cc095955d49f6b11cfd0ed75a5af8",
+    "detail_url": "https://siea.requea.com/do/Network/iotGateway:get?sysId=ce9d74a0af3d4fffab1a69bacaf0a034&pctx=341b2f6f712d43fe8e161bae9c080898",
     "last_connection": "2026-09-26T18:36:38+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">867652073217713</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" ",
@@ -1962,10 +1962,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1976,18 +1972,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=2e12e6a5579d484a9a2729338e1cb25f&pctx=7349be535cd34fc0983b0ad5ecde1f4a"
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=2e12e6a5579d484a9a2729338e1cb25f&pctx=ab201394cf114f9b9b090c3e5c16c616"
   },
   "00000008004CFA2D": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -1998,9 +1994,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=41ef483bc9aa4b4f8578c31c77973b07&pctx=7349be535cd34fc0983b0ad5ecde1f4a",
+    "detail_url": "https://ccvba.requea.com/do/Network/iotGateway:get?sysId=41ef483bc9aa4b4f8578c31c77973b07&pctx=ab201394cf114f9b9b090c3e5c16c616",
     "last_connection": "2026-07-30T12:29:56+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">89882280666054520154</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 proper",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">351626103645898</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" "
@@ -2009,10 +2009,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -2023,18 +2019,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvcmb.requea.com/do/Network/iotGateway:get?sysId=550ef9ae32a044e385a67b9854063dbe&pctx=74fd47d7c6a047b8afdcba38ea31d4d4"
+    "detail_url": "https://ccvcmb.requea.com/do/Network/iotGateway:get?sysId=550ef9ae32a044e385a67b9854063dbe&pctx=d645e4a800404cce972a0cbba983e3c1"
   },
   "00000008004D9E51": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -2045,9 +2041,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://ccvcmb.requea.com/do/Network/iotGateway:get?sysId=9c913eca9dc54c15abc3e1803a169c0f&pctx=74fd47d7c6a047b8afdcba38ea31d4d4",
+    "detail_url": "https://ccvcmb.requea.com/do/Network/iotGateway:get?sysId=9c913eca9dc54c15abc3e1803a169c0f&pctx=d645e4a800404cce972a0cbba983e3c1",
     "last_connection": "2026-08-12T19:08:49+02:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">359795836823551</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" "
@@ -2806,10 +2806,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -2820,18 +2816,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=64b9e4af6aba42c78de1fb8def50e326&pctx=b94f69e0baac4bf9a0632a29db066c02"
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=64b9e4af6aba42c78de1fb8def50e326&pctx=ea8db6ff718f40b79bdee54a716b0ae4"
   },
   "00000008004F12B9": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -2842,9 +2838,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=a43a8218b4d9498482bde50f7475e514&pctx=b94f69e0baac4bf9a0632a29db066c02"
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=a43a8218b4d9498482bde50f7475e514&pctx=ea8db6ff718f40b79bdee54a716b0ae4"
   },
   "00000008004BAB17": {
     "down_since": "2026-12-11T06:59:44+01:00",
@@ -2903,10 +2903,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -2917,18 +2913,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=005ee7ba682441e2a54f27da24fcc492&pctx=b94f69e0baac4bf9a0632a29db066c02"
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=005ee7ba682441e2a54f27da24fcc492&pctx=ea8db6ff718f40b79bdee54a716b0ae4"
   },
   "00000008004C7275": {
     "down_since": "2026-12-11T17:41:04+01:00",
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": false
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": false
       },
@@ -2939,10 +2935,14 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": false
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": false
       }
     ],
     "last_connection": "2026-12-11T17:41:04+01:00",
-    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=7487c12ca4e3403aa236608076adb1bf&pctx=fe7dc3733ac5442d8c59fe1d06863302",
+    "detail_url": "https://nevers.requea.com/do/Network/iotGateway:get?sysId=7487c12ca4e3403aa236608076adb1bf&pctx=eede1647f9b24273abce5fca5b70670c",
     "sim": "card",
     "commentaire": "Network REQUEA LoRaWAN Firmware Version Municipality Geo location Hauteur 00000008004C7275 Provisionnée 00000008004C7275 - - REQUEA LoRaWAN - - - - 00000008004C"
   },
@@ -2950,10 +2950,6 @@
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -2964,18 +2960,18 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=4b34e9d58c1a45209be77ca147548f93&pctx=b94f69e0baac4bf9a0632a29db066c02"
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=4b34e9d58c1a45209be77ca147548f93&pctx=ea8db6ff718f40b79bdee54a716b0ae4"
   },
   "00000008004F23F8": {
     "down_since": null,
     "samples": [
       {
-        "time": "2026-12-23T19:59:59.655806+01:00",
-        "up": true
-      },
-      {
         "time": "2026-12-24T01:22:48.097064+01:00",
         "up": true
       },
@@ -2986,9 +2982,13 @@
       {
         "time": "2026-12-24T19:45:28.025127+01:00",
         "up": true
+      },
+      {
+        "time": "2026-12-25T01:15:43.279581+01:00",
+        "up": true
       }
     ],
-    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=5ab0234bb7d04b1d98dc2016d3d6297c&pctx=b94f69e0baac4bf9a0632a29db066c02",
+    "detail_url": "https://hautbugey.requea.com/do/Network/iotGateway:get?sysId=5ab0234bb7d04b1d98dc2016d3d6297c&pctx=ea8db6ff718f40b79bdee54a716b0ae4",
     "last_connection": "2026-12-19T18:02:21+01:00",
     "sim": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">oui</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" data-rqpropn",
     "imei": "</span></div></td> <td class=\"rqval\" style=\"width:66%;\"><div class=\"rqtext\">868998082022258</div></td> </tr> <tr valign=\"top\" class=\"rqprop row mx-0 property \" "
